@@ -9,17 +9,17 @@
 </head>
 <body>
 
-    <nav class="navbar navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="/kendaraan">
-                Sistem E-Bengkel
-            </a>
-        </div>
-    </nav>
-
-    <div class="container mt-4">
-        @yield('content')
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/kendaraan">
+            Sistem E-Bengkel
+        </a>
     </div>
+</nav>
+
+<div class="container mt-4">
+    @yield('content')
+</div>
 
 </body>
 </html>
